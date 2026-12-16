@@ -5,8 +5,15 @@
 @layer base {
   * {
     -webkit-tap-highlight-color: transparent;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  html,
   body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     font-weight: 500;
